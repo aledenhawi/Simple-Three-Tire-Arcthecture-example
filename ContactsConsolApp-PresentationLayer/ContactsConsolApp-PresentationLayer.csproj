@@ -54,6 +54,10 @@
       <Project>{5e3c790b-72e4-4b77-93e9-f7d3e3193987}</Project>
       <Name>ContactsBusinessLayer</Name>
     </ProjectReference>
+    <ProjectReference Include="..\CountriesBusinesesLayer\CountriesBusinesesLayer.csproj">
+      <Project>{3bcd58aa-9b8f-401a-b902-b2c322e5dacb}</Project>
+      <Name>CountriesBusinesesLayer</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -2,4 +2,6 @@
   <Project Path="ContactsBusinessLayer/ContactsBusinessLayer.csproj" Id="5e3c790b-72e4-4b77-93e9-f7d3e3193987" />
   <Project Path="ContactsConsolApp-PresentationLayer/ContactsConsolApp-PresentationLayer.csproj" Id="26a6fcbe-9104-488a-b74f-382ae796184a" />
   <Project Path="ContactsDataLayer/ContactsDataAccessLayer.csproj" Id="a6e8388b-f90f-41bf-8f57-9d5ceed35d29" />
+  <Project Path="CountriesBusinesesLayer/CountriesBusinesesLayer.csproj" Id="3bcd58aa-9b8f-401a-b902-b2c322e5dacb" />
+  <Project Path="CountriesDataAccessLayer/CountriesDataAccessLayer.csproj" Id="00afb729-1229-4c77-923c-22b7c8f67e50" />
 </Solution>

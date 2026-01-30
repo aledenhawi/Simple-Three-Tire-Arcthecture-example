@@ -10,11 +10,4 @@ namespace ContactsDataAccessLayer
     {
          internal static string ConnectionString = "Server=.;Database=ContactsDB;User Id=sa; Password=123456;";
     }
-    class clsClass2
-    {
-        static void Nothing()
-        {
-       clsDataAccessSetteings.ConnectionString.ToString();
-        } 
-    }
 }
